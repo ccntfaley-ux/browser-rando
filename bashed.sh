@@ -6,7 +6,7 @@ path_to_basilisk=/home/user/Downloads/basilisk/basilisk
 risk="extreme" # low, medium, high, or extreme used for browsers with limited functionality, the higher, the more broken browsers you get
 #support for netsurf,mosaic,firefox,chromium,ladybird,epiphany,bassilisk,kristall, servo, and dillo
 #assumes debian and all browsers installed
-#for the reviewer the hours are mostly from setting up browsers, traubleshooting frogfind, and learning more bash
+#for the reviewer the hours are mostly from setting up browsers, troubleshooting frogfind, testing fully, and learning more bash
 mak=0
 min=1
 if [[ $risk == "low" ]]; then
