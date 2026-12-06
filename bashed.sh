@@ -1,6 +1,6 @@
 #placeholder variables
 
-path_to_kristall='/home/user/Downloads/Kristall-nightly-linux-x86_64.AppImage'
+path_to_kristall=/home/user/Downloads/Kristall-nightly-linux-x86_64.AppImage
 path_to_servo=/home/user/Downloads/servo/servoshell
 path_to_basilisk=/home/user/Downloads/basilisk/basilisk
 risk="extreme" # low, medium, high, or extreme used for browsers with limited functionality, the higher, the more broken browsers you get
@@ -30,7 +30,7 @@ fi
 while true; do
     read -r -p "site?" url
     num=$(( mak + $RANDOM % (max - mak) + 1))
-    echo $num
+    
     if [[ $pro != "http" ]]; then
         if [[  $((num % 2)) -eq 0 ]]; then
             dillo $pro://$url
