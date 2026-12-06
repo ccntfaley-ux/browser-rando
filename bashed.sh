@@ -7,6 +7,8 @@ risk="extreme" # low, medium, high, or extreme used for browsers with limited fu
 #support for netsurf,mosaic,firefox,chromium,ladybird,epiphany,bassilisk,kristall, servo, and dillo
 #assumes debian and all browsers installed
 #for the reviewer the hours are mostly from setting up browsers, troubleshooting frogfind, testing fully, and learning more bash
+
+# no more variables need changing, unless adding more browsers
 mak=0
 min=1
 if [[ $risk == "low" ]]; then
