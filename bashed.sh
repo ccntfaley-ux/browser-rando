@@ -26,7 +26,7 @@ if [[ $risk == "extreme" ]]; then
     echo "please do not expect full compatibilty on extreme risk"
 fi
 echo
-echo "For users on extreme you have to go into kristall and enable HTTP/HTTPS, and for mosaic frogfind requires an extra click"
+echo "For users on extreme you have to go into kristall and enable HTTP/HTTPS, and for mosaic/dillo frogfind requires an extra click"
 echo 
 read -r -p "Protocol? (ignore if not on extreme) [http/https], gopher, gemini " pro
 
@@ -58,7 +58,11 @@ while true; do
         elif [[ $num -eq 6 ]]; then
             ladybird $pro://$url
         elif [[ $num -eq 7 ]]; then
-            dillo $pro://$url
+            if [[ $pro != "gopher" && $pro != "gemini" ]]; then
+                dillo $pro://frogfind.com/read?a=$pro%3a%2f$url
+            else
+                dillo $pro://$url
+            fi
         elif [[ $num -eq 8 ]]; then
             $path_to_kristall $pro://$url
         elif [[ $num -eq 9 ]]; then
