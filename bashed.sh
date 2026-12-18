@@ -23,6 +23,7 @@ fi
 if [[ $risk == "extreme" ]]; then
     max=10
 fi
+echo "For users on extreme you have to go into kristall and enable HTTP/HTTPS if you plan or using those, and for mosaic frogfind requires an extra click"
 read -r -p "Protocol? (ignore if not on extreme) [http/https], gopher, gemini " pro
 
 if [[ $pro != "gopher" && $pro != "gemini" ]]; then
