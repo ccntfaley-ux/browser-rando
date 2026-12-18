@@ -19,11 +19,15 @@ if [[ $risk == "medium" ]]; then
 fi
 if [[ $risk == "high" ]]; then
     max=6
+    echo "please expect some sites being broken on high risk"
 fi
 if [[ $risk == "extreme" ]]; then
     max=10
+    echo "please do not expect full compatibilty on extreme risk"
 fi
-echo "For users on extreme you have to go into kristall and enable HTTP/HTTPS if you plan on using those, and for mosaic frogfind requires an extra click"
+echo
+echo "For users on extreme you have to go into kristall and enable HTTP/HTTPS, and for mosaic frogfind requires an extra click"
+echo 
 read -r -p "Protocol? (ignore if not on extreme) [http/https], gopher, gemini " pro
 
 if [[ $pro != "gopher" && $pro != "gemini" ]]; then
