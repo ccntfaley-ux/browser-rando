@@ -3,7 +3,7 @@
 path_to_kristall=/home/user/Downloads/Kristall-nightly-linux-x86_64.AppImage
 path_to_servo=/home/user/Downloads/servo/servoshell
 path_to_basilisk=/home/user/Downloads/basilisk/basilisk
-risk="extreme" # low, medium, high, or extreme used for browsers with limited functionality, the higher, the more broken browsers you get
+risk="high" # low, medium, high, or extreme used for browsers with limited functionality, the higher, the more broken browsers you get
 #support for netsurf,mosaic,firefox,chromium,ladybird,epiphany,bassilisk,kristall, servo, and dillo
 #assumes debian and all browsers installed
 #for the reviewer the hours are mostly from setting up browsers, troubleshooting frogfind, testing fully, and learning more bash
